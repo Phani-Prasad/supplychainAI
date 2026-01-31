@@ -1,0 +1,17 @@
+/* Fix for vertical bars in chart */
+.chart-container {
+  background: white !important;
+}
+
+.chart-bar-container {
+  background: transparent !important;
+}
+
+.chart-bar-container:hover {
+  background: transparent !important;
+}
+
+.chart-bar-container::before,
+.chart-bar-container::after {
+  display: none !important;
+}
